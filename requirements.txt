@@ -1,0 +1,12 @@
+numpy>=1.24
+matplotlib>=3.6
+scikit-learn>=1.2
+gudhi>=3.8
+ripser>=0.6
+persim>=0.3
+trimesh>=4.0
+Pillow>=10.0
+scipy>=1.10
+pytest>=7.0
+jupyter>=1.0
+notebook>=7.0
